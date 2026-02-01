@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@626&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+header{
+    background-image: 
+    linear-gradient(90deg,rgba(42, 123, 155, 0.5) 0%, rgba(237, 221, 83, 0.5) 100%)
+    ,url("https://sriet.ac.in/wp-content/uploads/2025/05/8.jpg");
+    background-position: center;
+    background-size: cover;
+    
+    
+}
+body{
+   background-color: rgb(223, 223, 223) ;
+   
+
+
+}
+header h2{
+
+    padding-top: 80px;
+    padding-left:20px;
+    color:aliceblue;
+}
+header h4{
+    padding-left:20px;
+    padding-bottom:60px;
+    color:white
+}
+*{
+    margin: 0;
+    padding: 0;
+    font-family:'Poppins';
+}
+ .r{
+    text-decoration: none;
+    color:aliceblue
+ }
+ .ab{
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+ }
+ .b{
+    margin:15px;
+   
+ }
+ nav{
+    background-color: rgb(33, 105, 126);
+    margin-bottom: 25px;
+ }
+ .our{
+   padding:20px;
+   padding-bottom: 10px;
+    margin-bottom:20px;
+    margin-top: 20px;
+   
+    height:120px;
+    width:527px;
+    display:flex;
+    flex-wrap: wrap;
+    background-color: white;
+    border-radius: 10px;
+    margin: 20px;
+    margin-left: 0;
+    
+    }
+ .y{
+   margin:0px;
+   padding: 0px;
+}
+.has{
+   display: flex;
+   height:120px;
+   width:527px;
+   background-color:white;
+   padding:20px;
+   padding-bottom: 10px;
+    margin-bottom:20px;
+    margin-top: 20px;
+    border-radius:10px ;
+   
+}
+.wow{
+   display:flex;
+   justify-content: flex-start;
+}
+.e{
+   display:flex;
+   background-color:rgba(128, 128, 128, 0.5);
+   padding:10px;
+   border-left:4px solid rgb(17, 82, 102);
+   width:1127px;
+   
+}
+h2{
+   color: rgb(33, 105, 126);
+   margin-top: 13px;
+}
+thead{
+background-color:rgb(33, 105, 126); 
+color:antiquewhite;
+}
+th{
+   padding:10px;
+   font-family: Arial, Helvetica, sans-serif;
+}
+td{
+   background-color: antiquewhite;
+   text-align: center;
+   padding:10px
+}
+table{
+     border-collapse:collapse 1; 
+     width:1150px;
+     margin-bottom: 6px;
+}
+img{
+   width:200px;
+   height:150px;
+   object-fit: cover;
+   border-radius:10px ;
+   margin:5px
+}
+label{
+   font-weight:500;
+}
+input{
+   width:400px;
+   margin-top:8px;
+   margin-bottom:8px;
+   height:25px;
+}
+select{
+   width:400px;
+   margin-top:8px ;
+   margin-bottom:8px;
+   height:25px;
+}
+textarea{
+   height:65px;
+   width:400px;
+   margin-top:8px;
+   margin-bottom:3px; 
+}
+.button{
+   height:35px;
+   border-radius:6px;
+   background-color:rgb(33, 105, 126);  
+color: white;
+}
+footer{
+   background-color: rgb(33, 105, 126);  ;
+   margin-top:100px;
+   padding:20px;
+   color: white;
+   text-align: center;
+}
+.container{
+   margin-left:12.5%;
+}
+
