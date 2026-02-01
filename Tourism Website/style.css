@@ -1,0 +1,341 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@626&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@626&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+    font-family: "Playfair";
+}
+header{
+    
+    color:black;
+}
+.kumari{
+    
+     
+     font-size: x-large;
+    
+    
+}
+a{
+    text-decoration:none; 
+    color:black;
+    font-family: "Poppins";
+}
+nav{
+    position:sticky;
+    bottom:20px;
+    
+
+    
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    font-size: medium;
+    margin-left:50px;
+    margin-right:50px; ;
+    }
+ul{
+    display:flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-content: center;    
+}
+li{
+    list-style-type:none;
+    margin:15px;
+    padding-top: 5px;
+    margin-left: 25px;
+    margin-right: 25px;   
+}
+.but{
+    background-color:rgba(253, 115, 6);
+    padding:5px;
+    border-radius:15px;   
+}
+.hero{
+    background-image: linear-gradient(90deg,rgba(0, 0, 0, 0.664) 0%, rgba(0, 0, 0, 0.363) 100%), url("../images/thiruvalluvar\ statue.jpeg") ;
+    width: 100%;
+    height: 100vh;
+    object-fit: contain;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color:white;
+    align-items: center;
+}
+.hero h1{
+    font-size: 4.5rem;
+    margin-bottom: 1rem;
+}
+.hero p{
+    font-size:1.2rem;
+    font-family: "Poppins";
+}
+.explore{
+    width: 180px;
+    height:48px;
+    border-radius:15px;
+    background-color:rgba(253, 115, 6); 
+    color:white; 
+    font-size: medium;
+    font-family: "Poppins";
+    
+}
+.imgTit{
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 20px;
+    font-family: "Playfair";
+    font-size:2rem;
+}
+   
+.imgTit p{
+    margin-top:15px ;
+    font-size:x-large;
+    font-family: "Poppins";
+}
+.imgsm h2{
+     color: rgb(216, 98, 8);
+     font-size:3rem;
+     word-spacing:2px;
+     margin-bottom:20px;    
+}
+.imgsm p{
+      font-size:1.07rem;
+      font-family: "Poppins";
+}
+.box1 h2{
+    color:rgb(10, 65, 82)
+}
+.box1{
+        
+        margin-top:25px;
+        margin-right:40px ;
+        font-size: 1.5rem;
+        text-align: center;
+        background-color:rgb(207, 207, 207);
+        border-radius:10px;
+        padding:15px;
+        height:120px;
+        width:176px;
+}
+.box{
+    display: flex;
+    flex-direction: row;
+}
+img{
+    height:672px;
+    width: 672px;
+    object-fit: contain;
+    border-radius:10px ;
+    position: relative;
+}
+.whole{
+    display: flex;
+    margin-right: 8%;
+    margin-left: 8%;
+}
+.right{
+    margin-top:80px;
+    padding:40px;
+    margin-left:20px;
+    line-height:32px;
+    
+}
+.bor{
+    position: absolute;
+    width:100%;
+    height: 100%;
+    border: 3px solid rgb(253, 185, 133);
+    top: 20px;
+    left: 20px;
+    border-radius: 10px;
+}
+.left{
+    position: relative;
+}
+.top{
+    margin-top:150px;
+    text-align: center;
+    font-size: 2rem;
+}
+.top p{
+    margin-top:20px;
+    font-size: 1.5rem;
+    font-family:"poppins";
+}
+.card1{
+    width:350px;
+    background-color:white;
+    border-radius: 15px;
+
+}
+.card1 img{
+    width:100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 0;
+}
+.cont{
+    padding: 2rem;
+}
+.cont h3{
+    margin-bottom:15px;
+    font-size: 2rem;
+}
+.cont p{
+     margin-bottom:15px;
+     font-family:"poppins";
+}
+.cont a{
+    font-size: large;
+    color: rgb(216, 98, 8);
+}
+.card-container{
+    display:flex;
+    flex-direction: row;
+    gap:2.5rem;
+    justify-content: center;
+    margin-top:4rem; 
+    margin-bottom: 80px;
+}
+
+
+.visual {
+    font-size:2rem;
+    
+    text-align:center;
+    margin-top:40px;  
+}
+.visual p{
+    margin-top:20px;
+    font-size:1.8rem;
+    margin-bottom:0px;
+}
+.gallery1{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-top: 60px;
+    overflow-x: hidden;
+    margin-bottom:130px ;
+    
+}
+.gallery1 img{
+    object-fit: cover;
+    object-position: center; 
+}
+.gal-in{
+    display: flex;
+}
+.gal-left img{
+    width: 692px;
+    height: 510px;
+    padding-left:130px;;
+}
+.gal-in img{
+    width: 333px;
+    height: 250px;
+    margin-left: 10px;
+}
+.last img{
+    width: 676px;
+    height: 250px;
+    margin-left: 10px;
+}
+ h3{
+    font-size: 2rem;
+    margin-bottom:25px;
+    margin-top: 90px;
+}
+.ac{
+    font-size: large;
+    
+}
+.last_left{
+    height:160px;
+    width:600px;
+    padding-left:7%px; 
+    color:white;
+
+}
+table{
+    border:  1px solid white;
+    border-collapse: collapse;
+    margin-left:30px; 
+    overflow: hidden;
+    border-radius:15px; ;
+    background-color:#196166 ;
+    margin-top:100px;
+}
+.tabular{
+    margin-left:30px;
+      margin-bottom:100px;
+}
+
+thead{
+    color:white;
+    background-color: rgb(234, 110, 16);
+}
+
+.tabular td,th{
+    padding:1.2rem;
+    border:1px solid; 
+}
+td{
+  color:white;
+}
+.essen{
+      background-color: #00363a;
+       
+}
+.all{
+    display: flex;
+    flex-direction: row;
+    justify-content:center;   
+}
+.ac{
+    line-height: 25px;
+    word-spacing:6px;
+}
+footer{
+    background-color: black;
+}
+.container1 h3{
+   font-size: 1.4rem;
+    color:white;
+    margin-bottom:20px;
+    margin-top:0px;
+    padding-top:70px;
+   
+    word-spacing:2.5px;  
+}
+
+.container1 p{
+    color:white;
+    
+    word-spacing:4px;  
+    line-height:23px;
+   
+}
+.container{
+    height:250px;
+    display:flex;
+    
+    
+}
+
+.container1{
+    display: flex;
+    flex-direction: column;
+    margin-left: 10%;
+}
+
